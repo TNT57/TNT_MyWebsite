@@ -3,7 +3,7 @@
 
 // Homepage bio paragraphs. Edit me freely.
 export const bioParagraphs: string[] = [
-  "I finished a Bachelor of Computer Science, majoring in Artificial Intelligence, at the University of Adelaide in 2026. I've interned as an AI engineer at Viettel Solutions, fine-tuning and evaluating NLP models before release, and worked as a research assistant automating threat-intelligence analysis with large language models.",
+  "I finished a Bachelor of Computer Science, majoring in Artificial Intelligence, at Adelaide University (formerly the University of Adelaide) in 2026. I've interned as an AI engineer at Viettel Solutions, benchmarking six open-source LLMs on AI hardware across 54 runs, and worked as a research assistant automating threat-intelligence analysis with large language models.",
   "Outside coursework, I build full projects end to end: a RAG system that answers real Australian visa questions with cited sources, and a grocery price comparison app that tracks tens of thousands of real product prices across three supermarket chains.",
 ];
 
@@ -26,17 +26,17 @@ export const background: BackgroundItem[] = [
   {
     label: "Study · 2023 to 2026",
     title: "Bachelor of Computer Science, major in Artificial Intelligence",
-    detail: "University of Adelaide, Global Citizens Scholarship. GPA 6.7/7.00.",
+    detail: "Adelaide University (formerly the University of Adelaide), Global Citizens Scholarship. GPA 6.7/7.00. 1st place, SQUAD x insightfactory.ai Datathon 2025.",
   },
   {
     label: "Internship",
     title: "AI Engineer Intern, Viettel Solutions",
-    detail: "Fine-tuned and evaluated NLP models before release.",
+    detail: "Benchmarked 6 open-source LLMs (1.1B to 14B) on AI hardware with vLLM across 54 runs, measuring speed, energy per token and memory use. Also compared rule-based, regex and LLM approaches for extracting information from contracts.",
   },
   {
     label: "Research",
     title: "Research Assistant",
-    detail: "Automated threat-intelligence analysis with large language models.",
+    detail: "Automated MITRE ATT&CK attack-flow generation from threat-intelligence reports with LLMs, and re-ran the pipeline on 15 real reports to compare Gemini 1.5 Flash with Gemini 1.5 Pro.",
   },
 ];
 
@@ -45,6 +45,7 @@ export const toolTicker: string[] = [
   "RAG",
   "ChromaDB",
   "Llama 3.3 70B",
+  "vLLM",
   "Gradient boosting",
   "Next.js",
   "tRPC",
